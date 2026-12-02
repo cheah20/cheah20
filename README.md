@@ -24,21 +24,6 @@ More about it in the repo, and more about me on my [personal site](https://cheah
   <img src="https://raw.githubusercontent.com/cheah20/cheah20/output/network.svg" width="100%" alt="My public repositories linked to the languages they use">
 </p>
 
-### 📌 Pinned Projects
-
-<p align="center">
-  <a href="https://github.com/cheah20/CareerBridgeAI"><img src="https://raw.githubusercontent.com/cheah20/cheah20/output/project-careerbridgeai.svg" width="49%" alt="CareerBridge AI"></a>
-  <a href="https://github.com/cheah20/NeuralTrade"><img src="https://raw.githubusercontent.com/cheah20/cheah20/output/project-neuraltrade.svg" width="49%" alt="NeuralTrade"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/cheah20/PayrollSystem"><img src="https://raw.githubusercontent.com/cheah20/cheah20/output/project-payrollsystem.svg" width="49%" alt="Payroll System"></a>
-  <a href="https://github.com/cheah20/StudentManagementSystem"><img src="https://raw.githubusercontent.com/cheah20/cheah20/output/project-studentmanagementsystem.svg" width="49%" alt="Student Management System"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/cheah20/FaceRecognitionDoorLock"><img src="https://raw.githubusercontent.com/cheah20/cheah20/output/project-facerecognitiondoorlock.svg" width="49%" alt="Face Recognition Door Lock"></a>
-  <a href="https://github.com/cheah20/DigitalIncubation"><img src="https://raw.githubusercontent.com/cheah20/cheah20/output/project-digitalincubation.svg" width="49%" alt="AI Engineer Path"></a>
-</p>
-
 ### 📈 Contributions
 
 <p align="center">
