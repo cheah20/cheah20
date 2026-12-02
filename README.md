@@ -2,7 +2,8 @@
 
 Year 3 Computer Science (Artificial Intelligence) student at Universiti Teknikal Malaysia Melaka (UTeM).
 I enjoy exploring the latest tools and sharpening my skills, and I'm still working hard to grow as an AI engineer.
-More about me on my [personal site](https://cheah20.github.io/CCF_PersonalSite/).
+Right now I'm working on my Workshop II project, [CareerBridge AI](https://github.com/cheah20/CareerBridgeAI).
+More about it in the repo, and more about me on my [personal site](https://cheah20.github.io/CCF_PersonalSite/).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/cheah20/cheah20/output/whales.gif" width="100%" alt="AI student at UTeM, learning AI engineering on my own. ASCII whales swim around the text.">
