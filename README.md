@@ -6,7 +6,7 @@ Right now I'm working on my Workshop II project, [CareerBridge AI](https://githu
 More about it in the repo, and more about me on my [personal site](https://cheah20.github.io/CCF_PersonalSite/).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cheah20/cheah20/output/whales.gif" width="100%" alt="AI student at UTeM, learning AI engineering on my own. ASCII whales swim around the text.">
+  <img src="https://raw.githubusercontent.com/cheah20/cheah20/output/pandas.gif" width="100%" alt="AI student at UTeM, learning AI engineering on my own. ASCII pandas walk around the text.">
 </p>
 <p align="center">
   <a href="mailto:cheahcheefoong08@gmail.com"><img src="https://img.shields.io/badge/Email-cheahcheefoong08%40gmail.com-f97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -59,4 +59,4 @@ More about it in the repo, and more about me on my [personal site](https://cheah
   <img src="https://count.getloli.com/@cheah20?theme=capoo-2" alt="Visitor count">
 </p>
 
-<sub>Whale animation idea from <a href="https://github.com/stackedlol/ascii-sharks">stackedlol/ascii-sharks</a> (MIT). Pac-Man graph by <a href="https://github.com/abozanona/pacman-contribution-graph">abozanona/pacman-contribution-graph</a>.</sub>
+<sub>Pac-Man graph by <a href="https://github.com/abozanona/pacman-contribution-graph">abozanona/pacman-contribution-graph</a>.</sub>
